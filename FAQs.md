@@ -1,6 +1,7 @@
 - [Do I need to have WhatsApp installed?](#do-i-need-to-have-whatsapp-installed)
 - [Is there any way to know the changes of the WhatsApp beta updates?](#is-there-any-way-to-know-the-changes-of-the-whatsapp-beta-updates)
 - [Do I need to manually check for updates when a new version of Beta Updater is available?](#do-i-need-to-manually-check-for-updates-when-a-new-version-of-beta-updater-is-available)
+- [Will be available on Google Play someday?](#will-be-available-on-google-play-someday)
 
 ***
 
